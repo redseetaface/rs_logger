@@ -1,4 +1,4 @@
-# dealer
+# netx
 https://geospatial-nft-market-place.web.app
 
 Respond hosting so slowly 
